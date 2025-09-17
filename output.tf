@@ -1,0 +1,4 @@
+output "ec2_public_ip" {
+    description = "value"
+    value = [for instance in aws_instance.ec2_public : instance.public_ip]
+}
